@@ -1,0 +1,1073 @@
+/* Style. Css */
+
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f5f7;
+    color: #222;
+}
+
+.container {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+
+/* Header */
+header {
+    background: #dce5f0;
+    padding: 25px 15px 18px;
+    text-align: center;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #60758a;
+    margin-bottom: 20px;
+}
+
+nav {
+    font-size: 18px;
+    color: #61758b;
+}
+
+nav a {
+    text-decoration: none;
+    color: #61758b;
+    margin: 0 3px;
+}
+
+nav a:hover {
+    color: #347bb6;
+}
+
+/* Hero Section */
+.hero {
+    background: #e8f1fb;
+    text-align: center;
+    padding: 30px 20px 22px;
+    border-radius: 18px;
+    margin: 10px 0 30px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    color: #29465f;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    color: #334c65;
+    margin-bottom: 15px;
+}
+
+.hero .btn {
+    display: block;
+    background: #4682b9;
+    color: white;
+    text-decoration: none;
+    padding: 18px;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.hero .btn:hover {
+    background: #326d9f;
+}
+
+/* Quick Access */
+.quick-access h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.card {
+    min-height: 185px;
+    padding: 25px 15px;
+    border-radius: 17px;
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card .icon {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 25px;
+    color: #222;
+    margin-bottom: 18px;
+}
+
+.card p {
+    font-size: 23px;
+}
+
+/* Card Colors */
+.green {
+    background: #e4f1e9;
+    color: #47765f;
+}
+
+.yellow {
+    background: #fff0d8;
+    color: #967332;
+}
+
+.purple {
+    background: #e9e3f7;
+    color: #77618e;
+}
+
+.pink {
+    background: #f8e5e8;
+    color: #a26170;
+}
+
+/* About Section */
+.about {
+    background: #eeeeee;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 17px;
+    margin-top: 10px;
+}
+
+.about h2 {
+    font-size: 28px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Contact Section */
+.contact {
+    background: #dce8f5;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 17px;
+    margin-top: 10px;
+}
+
+.contact h2 {
+    font-size: 28px;
+    color: #345879;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    font-size: 22px;
+    color: #476582;
+}
+
+.contact a {
+    color: #476582;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background: #26374c;
+    color: white;
+    text-align: center;
+    padding: 18px 10px;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    .container {
+        margin: 10px;
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        font-size: 15px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 19px;
+    }
+
+    .hero .btn {
+        font-size: 23px;
+    }
+
+    .quick-access h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        min-height: 180px;
+        padding: 20px 10px;
+    }
+
+    .card h3 {
+        font-size: 21px;
+    }
+
+    .card p {
+        font-size: 18px;
+    }
+
+    .about h2,
+    .contact h2 {
+        font-size: 24px;
+    }
+
+    .about p,
+    .contact p {
+        font-size: 18px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
+
+/* Popup noticed */
+
+
+
+/* ===== JavaScript Popup Styles ===== */
+
+.hub-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.hub-modal {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 22px;
+    border-radius: 18px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.hub-modal h2 {
+    color: #345879;
+    margin-bottom: 20px;
+}
+
+.hub-modal p {
+    font-size: 17px;
+    color: #444;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.hub-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #777;
+}
+
+.hub-ok {
+    background: #4682b9;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 18px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hub-ok:hover {
+    background: #326d9f;
+}
+
+/* Login form */
+#loginForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#loginForm input {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 16px;
+}
+
+.login-note {
+    font-size: 13px !important;
+    margin-top: 15px;
+}
+
+/* Toast notification */
+.hub-toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%, 30px);
+    background: #26374c;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 12px;
+    opacity: 0;
+    transition: 0.3s ease;
+    z-index: 10000;
+    text-align: center;
+    width: max-content;
+    max-width: 90%;
+}
+
+.hub-toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+
+ /* Study Materials popup  */
+
+
+
+/* =================================
+   STUDY MATERIALS POPUP
+================================= */
+
+.resource-modal {
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.resource-modal > p {
+    margin-bottom: 18px;
+}
+
+#resourceSearch {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+#resourceSearch:focus {
+    border-color: #4682b9;
+    box-shadow: 0 0 5px rgba(70, 130, 185, 0.2);
+}
+
+/* Individual subject card */
+.resource-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+    background: #f1f6fb;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.resource-icon {
+    font-size: 32px;
+}
+
+.resource-info {
+    flex: 1;
+}
+
+.resource-info h3 {
+    font-size: 18px;
+    color: #29465f;
+    margin-bottom: 6px;
+}
+
+.resource-info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.download-btn {
+    display: inline-block;
+    background: #4682b9;
+    color: white;
+    text-decoration: none;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.download-btn:hover {
+    background: #326d9f;
+}
+
+.no-results {
+    padding: 20px;
+    color: #777;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .resource-card {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .resource-icon {
+        font-size: 26px;
+    }
+
+    .resource-info h3 {
+        font-size: 16px;
+    }
+
+    .download-btn {
+        font-size: 13px;
+    }
+}
+
+
+/* 
+Notice css 2 */
+
+
+
+/* =================================
+   NOTICE BOARD DESIGN  2
+================================= */
+
+.notice-modal {
+    max-height: 88vh;
+    overflow-y: auto;
+}
+
+.notice-modal > p {
+    margin-bottom: 18px;
+}
+
+#noticeSearch,
+#noticeFilter,
+#noticeForm input,
+#noticeForm select,
+#noticeForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #d2dbe5;
+    border-radius: 9px;
+    font-size: 15px;
+    background: #fff;
+    color: #333;
+}
+
+#noticeSearch:focus,
+#noticeForm input:focus,
+#noticeForm textarea:focus {
+    outline: none;
+    border-color: #4682b9;
+}
+
+.notice-card {
+    background: #f0f5fa;
+    border-left: 5px solid #4682b9;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.notice-card h3 {
+    font-size: 18px;
+    color: #29465f;
+    margin-bottom: 10px;
+}
+
+.notice-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.notice-card small {
+    display: block;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.notice-category {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    background: #dce8f5;
+    color: #345879;
+}
+
+.notice-category.exam {
+    background: #fff0d8;
+    color: #967332;
+}
+
+.notice-category.holiday {
+    background: #e4f1e9;
+    color: #47765f;
+}
+
+.notice-category.assignment {
+    background: #f8e5e8;
+    color: #a26170;
+}
+
+.notice-category.event {
+    background: #e9e3f7;
+    color: #77618e;
+}
+
+.notice-category.other {
+    background: #e8e8e8;
+    color: #555;
+}
+
+.delete-notice {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.delete-notice:hover {
+    background: #bd3834;
+}
+
+.no-notices {
+    text-align: center;
+    color: #777;
+    padding: 25px 10px;
+}
+
+.add-notice-heading {
+    color: #345879;
+    margin: 20px 0 15px;
+    text-align: left;
+}
+
+#noticeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+#noticeForm textarea {
+    resize: vertical;
+}
+
+#noticeForm .hub-ok {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.notice-demo-note {
+    font-size: 12px !important;
+    color: #888 !important;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .notice-card {
+        padding: 12px;
+    }
+
+    .notice-card h3 {
+        font-size: 16px;
+    }
+
+    .notice-card p {
+        font-size: 14px;
+    }
+}
+
+
+
+/* 
+Event style 2 */
+
+
+
+
+/* EVENTS CALENDAR   2 */
+
+.events-modal {
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.events-modal h2 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+#eventSearch,
+#eventFilter,
+#eventForm input,
+#eventForm select,
+#eventForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.event-card {
+    background: #f1f5f9;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+}
+
+.event-card h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+.event-card p {
+    margin: 7px 0;
+    color: #444;
+}
+
+#eventForm textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#eventForm button,
+.delete-event {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+}
+
+#eventForm button {
+    background: #2563eb;
+}
+
+.delete-event {
+    background: #dc2626;
+    margin-top: 8px;
+}
+
+#eventForm button:hover {
+    background: #1d4ed8;
+}
+
+.delete-event:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    .events-modal {
+        width: 95%;
+        padding: 15px;
+    }
+}
+
+
+
+
+
+ /* Event style 2 */
+
+
+/* EVENTS CALENDAR */
+
+/* .events-modal {
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.events-modal h2 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+#eventSearch,
+#eventFilter,
+#eventForm input,
+#eventForm select,
+#eventForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.event-card {
+    background: #f1f5f9;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+}
+
+.event-card h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+.event-card p {
+    margin: 7px 0;
+    color: #444;
+}
+
+#eventForm textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#eventForm button,
+.delete-event {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+}
+
+#eventForm button {
+    background: #2563eb;
+}
+
+.delete-event {
+    background: #dc2626;
+    margin-top: 8px;
+}
+
+#eventForm button:hover {
+    background: #1d4ed8;
+}
+
+.delete-event:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    .events-modal {
+        width: 95%;
+        padding: 15px;
+    }
+}
+ */
+
+   /*     New event for my button carrection      */
+
+/* =================================
+   EVENTS CALENDAR POPUP
+================================= */
+
+.events-modal {
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.events-modal h2 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+#eventSearch,
+#eventFilter,
+#eventForm input,
+#eventForm select,
+#eventForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.event-card {
+    background: #f1f5f9;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+}
+
+.event-card h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+.event-card p {
+    margin: 7px 0;
+    color: #444;
+}
+
+#eventForm textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#eventForm button,
+.delete-event {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+}
+
+#eventForm button {
+    background: #2563eb;
+}
+
+.delete-event {
+    background: #dc2626;
+    margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+    .events-modal {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+
+
+         /* new dashboard css................................############### */
+
+
+
+
+
+/* =================================
+   STUDENT DASHBOARD
+================================= */
+
+.student-dashboard {
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.student-dashboard h2 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.dashboard-welcome {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.dashboard-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #eff6ff;
+    padding: 18px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.dashboard-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #dbeafe;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.dashboard-profile h3 {
+    margin: 0 0 5px;
+    color: #1e40af;
+}
+
+.dashboard-profile p {
+    margin: 0;
+    color: #555;
+    word-break: break-word;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.dashboard-stat {
+    background: #f1f5f9;
+    padding: 16px 8px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.dashboard-stat h3 {
+    color: #2563eb;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.dashboard-stat p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.dashboard-section {
+    background: #f8fafc;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.dashboard-section h3 {
+    color: #1e40af;
+    margin-bottom: 12px;
+}
+
+.dashboard-section p {
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dashboard-actions button {
+    flex: 1;
+    min-width: 130px;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.dashboard-actions button:hover {
+    background: #1d4ed8;
+}
+
+.dashboard-actions .logout-btn {
+    background: #dc2626;
+}
+
+.dashboard-actions .logout-btn:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 500px) {
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-actions {
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
