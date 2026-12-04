@@ -1361,22 +1361,3 @@ function showEvents() {
 
     renderEvents();
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
